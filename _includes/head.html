@@ -1,11 +1,11 @@
 <head>
-    {% include head/redirect.html %}
-    {% include head/meta.html %}
-    {% seo %}
-
     {% if site.gtm_id and site.gtm_id != "" %}
         {% include head/google_tag_manager.html %}
     {% endif %}
+
+    {% include head/redirect.html %}
+    {% include head/meta.html %}
+    {% seo %}
 
     {% if site.google_analytics_id and site.google_analytics_id != "" %}
         {% include head/google_analytics.html %}
