@@ -26,6 +26,7 @@ layout: default
     <div class="work-content">
         {{ content }}
     </div>
+    {% include adsense.html slot="work_slot" %}
 
     {% if page.tags.size > 0 %}
     <nav class="work-tags page-width" aria-label="Temas de esta lectura">

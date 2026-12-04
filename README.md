@@ -44,6 +44,10 @@ Para publicar una obra:
 
 Cada obra enlaza a su autor y edición; cada perfil reúne las obras publicadas. El cuerpo de las obras se conserva en Markdown, con párrafos y diálogos legibles en el sitio.
 
+## Espacios de AdSense
+
+Hay una ubicación prevista al final de cada artículo del blog y otra después del texto de cada obra. El ID de editor está configurado en `_config.yml`; los campos `adsense.blog_slot` y `adsense.work_slot` están vacíos porque aún faltan los IDs de unidad correspondientes, que se obtienen desde AdSense. Añade cada ID real a su campo para activar esa ubicación. Mientras un ID falte, no se genera código de anuncio; estas ubicaciones no aparecen en otras páginas.
+
 ## Estructura
 
 ```text
