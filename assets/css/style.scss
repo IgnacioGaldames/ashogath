@@ -27,6 +27,10 @@ html {
 }
 
 body {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100dvh;
+  flex-direction: column;
   margin: 0;
   color: var(--ink);
   background: var(--paper);
@@ -174,7 +178,7 @@ p {
 }
 
 main {
-  min-height: 60vh;
+  flex: 1;
 }
 
 .home-hero {
@@ -685,7 +689,7 @@ main {
 }
 
 .post-content {
-  width: min(100% - var(--page-gutter) * 2, 68ch);
+  width: min(100% - var(--page-gutter) * 2, 76ch);
   margin-inline: auto;
   padding-block: 2rem 4rem;
   font-size: 1.08rem;
