@@ -21,6 +21,11 @@ behance_username: ""
 flickr_username: ""
 tumblr_username: ""
 
+adsense:
+  publisher_id: "ca-pub-2691096179558388"
+  blog_slot: ""
+  work_slot: ""
+
 markdown: kramdown
 permalink: pretty
 show_excerpts: true

@@ -696,6 +696,25 @@ main {
   max-width: none;
 }
 
+.ad-placement {
+  width: min(100% - var(--page-gutter) * 2, 68ch);
+  margin: 0 auto clamp(2rem, 5vw, 4rem);
+}
+
+.ad-placement-label {
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.ad-placement .adsbygoogle {
+  min-height: 5rem;
+}
+
 .site-footer {
   padding-block: 2.5rem;
   color: var(--white);
