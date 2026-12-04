@@ -23,8 +23,10 @@ tumblr_username: ""
 
 adsense:
   publisher_id: "ca-pub-2691096179558388"
-  blog_slot: ""
-  work_slot: ""
+  blog_slot: "1553196646"
+  work_slot: "1553196646"
+  blog_autorelaxed_slot: "9688058729"
+  work_autorelaxed_slot: "9688058729"
 
 markdown: kramdown
 permalink: pretty

@@ -46,7 +46,7 @@ Cada obra enlaza a su autor y edición; cada perfil reúne las obras publicadas.
 
 ## Espacios de AdSense
 
-Hay una ubicación prevista al final de cada artículo del blog y otra después del texto de cada obra. El ID de editor está configurado en `_config.yml`; los campos `adsense.blog_slot` y `adsense.work_slot` están vacíos porque aún faltan los IDs de unidad correspondientes, que se obtienen desde AdSense. Añade cada ID real a su campo para activar esa ubicación. Mientras un ID falte, no se genera código de anuncio; estas ubicaciones no aparecen en otras páginas.
+Hay una ubicación prevista al final de cada artículo del blog y otra después del texto de cada obra. Cada una muestra dos unidades: una gráfica y otra `autorelaxed`. El ID de editor y las unidades están configurados en `_config.yml` (`blog_slot` / `work_slot` y `blog_autorelaxed_slot` / `work_autorelaxed_slot`). El include carga el script de AdSense una sola vez por página y ejecuta un `push` por cada unidad configurada. Estas ubicaciones no aparecen en otras páginas.
 
 ## Estructura
 
