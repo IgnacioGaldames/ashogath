@@ -2,10 +2,10 @@
 <html lang="{{ page.lang | default: site.lang | default: 'es' }}">
     {% include head.html %}
 <body>
-    <a class="visually-hidden-focusable skip-link" href="#main-content">Saltar al contenido</a>
     {% if site.gtm_id and site.gtm_id != "" %}
         {% include head/google_tag_manager_noscript.html %}
     {% endif %}
+    <a class="visually-hidden-focusable skip-link" href="#main-content">Saltar al contenido</a>
     <header class="site-header">
         {% include header.html %}
     </header>
